@@ -1,0 +1,11 @@
+$ python run.py 
+nested AP 0.7873 TP FP FN [(267, 35, 284)] alerts 302 loss 887
+events AP 0.7766 TP FP FN [(281, 51, 270)] alerts 332 loss 861
+windowGBDT AP 0.7516 TP FP FN [(286, 71, 265)] alerts 357 loss 866
+Choose (861, 'events')
+
+$ python run.py --capacity 310
+nested AP 0.7873 TP FP FN [(267, 35, 284)] alerts 302 loss 887
+events AP 0.7766 TP FP FN [(281, 51, 270)] alerts 332 loss 861
+windowGBDT AP 0.7516 TP FP FN [(286, 71, 265)] alerts 357 loss 866
+Choose (887, 'nested')
